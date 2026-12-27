@@ -308,6 +308,11 @@ return {
 				ui.close()
 			end, { desc = " Debug: Quit debugger" })
 
+			vim.keymap.set("n", "<F1>", dap.continue, { desc = " Debugger continue" })
+			vim.keymap.set("n", "<F2>", dap.step_into, { desc = " Debugger step into" })
+			vim.keymap.set("n", "<F3>", dap.step_over, { desc = " Debugger step over" })
+			vim.keymap.set("n", "<F4>", dap.step_out, { desc = " Debugger step out" })
+			vim.keymap.set("n", "<F5>", dap.restart, { desc = " Debugger restart" })
 			vim.keymap.set("n", "<leader>dc", dap.continue, { desc = " Debugger continue" })
 			vim.keymap.set("n", "<leader>dsi", dap.step_into, { desc = " Debugger step into" })
 			vim.keymap.set("n", "<leader>dso", dap.step_over, { desc = " Debugger step over" })
